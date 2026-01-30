@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReCash - Inteligência Financeira</title>
+
+  <!-- Fonte Google (pode trocar se quiser) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+ <header class="header">
+  <div class="container header__content header__content--centered">
+
+    <!-- MENU ESQUERDO -->
+    <nav class="nav nav--left">
+      <ul class="nav__list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#servicos">Planejamento</a></li>
+        <li><a href="#para-quem">Para quem é</a></li>
+      </ul>
+    </nav>
+
+    <!-- LOGO CENTRAL -->
+    <a href="#home" class="logo logo--center">
+      <img src="ReCash-04.png" alt="ReCash Inteligência Financeira" />
+    </a>
+
+    <!-- MENU DIREITO -->
+    <nav class="nav nav--right">
+      <ul class="nav__list">
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#informacoes">Endereço</a></li>
+      </ul>
+    </nav>
+
+    <!-- BOTÃO MOBILE -->
+    <button class="nav__toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+
+</div>
+
+  <!-- HERO -->
+  <main id="home" class="hero">
+    <div class="container hero__content">
+      <section class="hero__left">
+        <p class="hero__eyebrow">Gestão de patrimônio e inteligência financeira</p>
+
+        <h1 class="hero__title">
+          Saia das dívidas e se organize
+          <span class="hero__title-highlight">financeiramente.</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Com o planejamento financeiro da ReCash, você entende, organiza e transforma
+          sua relação com o dinheiro. Ideal para pessoas com dívidas, empresas pagando empréstimos com juros absurdos e quem quer ter controle do seu dinheiro.
+        </p>
+
+        <div class="hero__cta-group">
+          <a
+            href="https://wa.me/5599999999999?text=Quero%20dar%20o%20primeiro%20passo%20com%20a%20ReCash"
+            class="btn btn--primary"
+            target="_blank"
+          >
+            Falar com a ReCash
+          </a>
+
+          <button class="btn btn--ghost" data-scroll-to="#servicos">
+            Ver como funciona
+          </button>
+        </div>
+
+        <div class="hero__social-proof">
+          <div class="hero__avatars">
+            <span class="hero__avatar-circle"></span>
+            <span class="hero__avatar-circle"></span>
+            <span class="hero__avatar-circle"></span>
+          </div>
+          <p class="hero__social-text">
+            + dezenas de famílias e jovens atendidos com atendimento humano e sigiloso.
+          </p>
+        </div>
+      </section>
+
+    
+        <div class="hero__numbers">
+  <p class="hero__numbers-title">NOSSOS NÚMEROS</p>
+
+  <div class="hero__stats">
+    <div class="hero__stat">
+      <span class="hero__stat-number" data-count="98">0</span>
+      <div class="hero__stat-label">Satisfação dos clientes (NPS)</div>
+    </div>
+
+    <div class="hero__stat">
+      <span class="hero__stat-number" data-count="190">0</span>
+      <div class="hero__stat-label">Mil organizados em planejamentos</div>
+    </div>
+
+    <div class="hero__stat">
+      <span class="hero__stat-number" data-count="2">0</span>
+      <div class="hero__stat-label">Mil economizados em juros e taxas</div>
+    </div>
+  </div>
+</div>
+
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- SEÇÃO: BENEFÍCIOS / SERVIÇOS -->
+  <section id="servicos" class="section section--light">
+    <div class="container">
+      <header class="section__header">
+        <p class="section__eyebrow">Planejamento financeiro ReCash</p>
+        <h2 class="section__title">O que você recebe no atendimento</h2>
+        <p class="section__subtitle">
+          Um plano simples, prático e personalizado para você sair do vermelho,
+          organizar o orçamento e dar os primeiros passos nos investimentos.
+        </p>
+      </header>
+
+      <div class="grid grid--3">
+
+        <!-- ADICIONADO: card__icon + classes coloridas -->
+        <article class="card card--green">
+          <div class="card__icon"></div>
+          <h3 class="card__title">Análise financeira completa</h3>
+          <p class="card__text">
+            Entendemos a sua situação real: ganhos, gastos, dívidas e objetivos.
+            A partir disso, montamos um diagnóstico claro da sua vida financeira.
+          </p>
+        </article>
+
+        <article class="card card--purple">
+          <div class="card__icon"></div>
+          <h3 class="card__title">Acompanhamento personalizado</h3>
+          <p class="card__text">
+            Você não fica sozinho: especialistas caminham com você, ajustando o plano
+            conforme a sua rotina e evolução.
+          </p>
+        </article>
+
+        <article class="card card--green">
+          <div class="card__icon"></div>
+          <h3 class="card__title">Plano prático e acessível</h3>
+          <p class="card__text">
+            Passo a passo para sair do vermelho, controlar gastos e começar a investir
+            mesmo com pouco dinheiro.
+          </p>
+        </article>
+
+        <!-- os próximos NÃO alterei, para manter igual -->
+        <article class="card">
+          <h3 class="card__title">Comece a investir do zero</h3>
+          <p class="card__text">
+            Orientações simples, sem “financeirês”, para que você entenda onde está
+            colocando seu dinheiro e invista com segurança.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Atendimento humano e sigiloso</h3>
+          <p class="card__text">
+            Nada de julgamentos. Você é acolhido, ouvido e tratado com total
+            privacidade em cada conversa.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Foco em resultados reais</h3>
+          <p class="card__text">
+            Nosso objetivo é ver você dormir mais tranquilo, sem dívidas
+            sufocando e com um futuro financeiro construído com calma.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AS OUTRAS SEÇÕES FICAM EXATAMENTE IGUAIS -->
+
+  <section id="para-quem" class="section">
+    <div class="container">
+      <header class="section__header">
+        <p class="section__eyebrow">Para quem a ReCash foi criada</p>
+        <h2 class="section__title">É para você se...</h2>
+      </header>
+
+      <div class="grid grid--3">
+        <article class="card card--outlined">
+          <h3 class="card__title">Famílias endividadas</h3>
+          <p class="card__text">
+            Querem se livrar das dívidas, parar de viver no limite do cheque especial
+            e recuperar o controle financeiro do lar.
+          </p>
+        </article>
+
+        <article class="card card--outlined">
+          <h3 class="card__title">Jovens que querem investir</h3>
+          <p class="card__text">
+            Estão começando a vida financeira e querem aprender a investir com
+            segurança e planejamento desde cedo.
+          </p>
+        </article>
+
+        <article class="card card--outlined">
+          <h3 class="card__title">Empresas que precisam de capital de giro</h3>
+          <p class="card__text">
+            Dinheiro na conta para investir na sua empresa com parcelas e juros que cabem no seu bolso!
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <header class="section__header">
+        <p class="section__eyebrow">Passo a passo</p>
+        <h2 class="section__title">Como funciona o atendimento ReCash</h2>
+      </header>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step__number">1</span>
+          <div class="step__content">
+            <h3 class="step__title">Você conversa com a equipe ReCash</h3>
+            <p class="step__text">
+              No primeiro contato, entendemos sua realidade, seus desafios e o que
+              você quer conquistar com seu dinheiro.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <span class="step__number">2</span>
+          <div class="step__content">
+            <h3 class="step__title">Montamos um plano personalizado</h3>
+            <p class="step__text">
+              Criamos um planejamento financeiro adaptado à sua rotina, renda e
+              objetivos, com ações práticas e claras.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <span class="step__number">3</span>
+          <div class="step__content">
+            <h3 class="step__title">Acompanhamos sua evolução</h3>
+            <p class="step__text">
+              Você recebe orientação contínua para se manter no caminho, ajustar
+              o plano e celebrar cada conquista financeira.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="container">
+      <header class="section__header">
+        <p class="section__eyebrow">Perguntas frequentes</p>
+        <h2 class="section__title">Ainda com dúvidas?</h2>
+      </header>
+
+      <div class="faq">
+
+        <article class="faq__item">
+          <button class="faq__question">
+            É só pra quem tem dívidas?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Não! A ReCash também ajuda quem quer começar a investir ou organizar
+              melhor o dinheiro, mesmo que não tenha dívidas.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq__item">
+          <button class="faq__question">
+            Preciso ter muito dinheiro pra contratar o serviço?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Nada disso! O atendimento é acessível e pensado para a sua realidade,
+              sem exigência de grandes valores para começar.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq__item">
+          <button class="faq__question">
+            O atendimento é sigiloso?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Sim! Aqui você é tratado com respeito, sem julgamentos e com total
+              privacidade em todas as sessões.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq__item">
+          <button class="faq__question">
+            Como funciona o atendimento na prática?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Você conversa com a equipe da ReCash, conta sua situação e recebe um
+              plano personalizado para organizar sua vida financeira e começar a
+              investir com segurança.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <section id="informacoes" class="section section--light">
+  <div class="container">
+    <header class="section__header">
+      <p class="section__eyebrow">Fale com a ReCash</p>
+      <h2 class="section__title">Entre em contato</h2>
+      <p class="section__subtitle">
+        Estamos prontos para te ajudar a organizar sua vida financeira.
+      </p>
+    </header>
+
+    <div style="text-align: center;">
+      <a
+        href="https://wa.me/5516996282620?text=Quero%20organizar%20minha%20vida%20financeira%20com%20a%20ReCash"
+        class="btn btn--primary"
+        target="_blank"
+      >
+        Falar com a ReCash no WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+    
+
+<footer class="footer">
+  <div class="container footer__content">
+    <p>
+      © 2026 ReCash Inteligência Financeira. Todos os direitos reservados.
+      Site produzido por: Estúdio Pink Design 
+    </p>
+  </div>
+</footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
